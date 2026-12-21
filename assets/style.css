@@ -1,0 +1,119 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f8;
+    color: #242333;
+    max-width: 650px;
+    margin: 80px auto;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+body > form {
+    display: flex;
+    gap: 10px;
+    background: white;
+    padding: 12px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+input[type="text"] {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #e8e7ee;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+}
+
+input[type="text"]:focus {
+    border-color: #8173e8;
+}
+
+button {
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+body > form button {
+    background: #7667df;
+    color: white;
+}
+
+body > form button:hover {
+    background: #6253ca;
+}
+
+hr {
+    border: none;
+    margin: 25px 0;
+}
+
+body > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: white;
+    padding: 16px;
+    margin-bottom: 12px;
+    border-radius: 13px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.03);
+}
+
+body > div span {
+    flex: 1;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+body > div form {
+    display: inline;
+}
+
+body > div form button {
+    padding: 9px 13px;
+}
+
+body > div form:first-of-type button {
+    background: #eeecff;
+    color: #6d5bd0;
+}
+
+body > div form:last-of-type button {
+    background: #fff0f0;
+    color: #df6262;
+}
+
+body > div form button:hover {
+    opacity: 0.75;
+}
+
+@media (max-width: 500px) {
+    body {
+        margin: 35px auto;
+    }
+
+    body > div {
+        flex-wrap: wrap;
+    }
+}
